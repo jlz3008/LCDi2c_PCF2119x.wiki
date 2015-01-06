@@ -2,4 +2,4 @@
 ## Roadmap
 * Add documentation (more examples, fritzing diagrams, datasheets, etc)
 * Support LCDEXPANDED API
-* Support LiquidCrystall like functions autoscroll(), noAutoscroll(), leftToRight(), rightToLeft(), scrollDisplayLeft(), scrollDisplayRight(),createChar()
+* Support LiquidCrystall like functions autoscroll(), noAutoscroll(), scrollDisplayLeft(), scrollDisplayRight(),createChar()
